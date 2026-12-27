@@ -72,22 +72,9 @@ export function Navbar({ lang, setLang }: NavbarProps) {
           <div className="flex items-center justify-between h-16 lg:h-20">
             {/* Logo */}
             <Link href="/" className="flex items-center gap-3 group">
-              <div className="relative w-10 h-10 rounded-xl overflow-hidden shadow-lg shadow-primary/20 group-hover:shadow-primary/40 transition-shadow duration-300">
-                <Image
-                  src="/logo/Logo.png"
-                  alt="Reactive Switcher"
-                  fill
-                  className="object-cover"
-                  sizes="40px"
-                />
-              </div>
-              <div className="hidden sm:block">
-                <span className="text-lg font-bold text-foreground">
-                  Reactive
-                </span>
-                <span className="text-lg font-bold text-primary">Switcher</span>
-              </div>
-            </Link>
+              <Image src="/brand/logo.svg" alt="Drape Switcher" width={192} height={30} className="family-logo light-logo"/>
+ <Image src="/brand/logo-dark.svg" alt="Drape Switcher" width={192} height={30} className="family-logo dark-logo"/>
+ </Link>
 
             {/* Desktop Navigation */}
             <div className="hidden lg:flex items-center gap-1">
@@ -113,7 +100,7 @@ export function Navbar({ lang, setLang }: NavbarProps) {
                 )
               )}
               <a
-                href="https://github.com/poyrazavsever/reactive-switcher"
+                href="https://github.com/poyrazavsever/drape-switcher"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="relative px-4 py-2 text-sm font-medium text-secondary hover:text-foreground transition-colors group flex items-center gap-1.5"
@@ -157,7 +144,7 @@ export function Navbar({ lang, setLang }: NavbarProps) {
 
               {/* GitHub Star - Desktop */}
               <a
-                href="https://github.com/poyrazavsever/reactive-switcher"
+                href="https://github.com/poyrazavsever/drape-switcher"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hidden md:flex items-center gap-2 px-4 py-2 text-sm font-medium bg-foreground text-background rounded-full hover:opacity-90 transition-opacity"
@@ -239,7 +226,7 @@ export function Navbar({ lang, setLang }: NavbarProps) {
 
             {/* Mobile GitHub Button */}
             <a
-              href="https://github.com/poyrazavsever/reactive-switcher"
+              href="https://github.com/poyrazavsever/drape-switcher"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center justify-center gap-2 mx-4 py-3 text-sm font-medium bg-foreground text-background rounded-xl"
