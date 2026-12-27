@@ -32,7 +32,7 @@ export default function Topic() {
           <CodeBlock
             id="install"
             language="bash"
-            code="npm install drape-switcher"
+            code="npm install @drapeui/switcher"
             copied={copied}
             onCopy={copyToClipboard}
           />
@@ -50,7 +50,7 @@ export default function Topic() {
             id="themes"
             language="typescript"
             filename="themes.ts"
-            code={`import { ThemesConfig } from 'drape-switcher';
+            code={`import { ThemesConfig } from '@drapeui/switcher';
 
 export const themes: ThemesConfig = {
   light: {
@@ -109,7 +109,7 @@ export const themes: ThemesConfig = {
             id="provider"
             language="tsx"
             filename="app/layout.tsx"
-            code={`import { ThemeProvider } from 'drape-switcher';
+            code={`import { ThemeProvider } from '@drapeui/switcher';
 import { themes } from './themes';
 
 export default function RootLayout({ children }) {
@@ -146,7 +146,7 @@ export default function RootLayout({ children }) {
             language="tsx"
             filename="components/ThemeButton.tsx"
             code={`'use client';
-import { useTheme } from 'drape-switcher';
+import { useTheme } from '@drapeui/switcher';
 
 export function ThemeButton() {
   const { theme, setTheme, toggleTheme, themes } = useTheme();

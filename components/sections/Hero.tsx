@@ -12,7 +12,7 @@ export function Hero({ lang }: { lang: Lang }) {
   const tr = lang === "tr";
   const [code, setCode] = useState(false);
   const snippet = `"use client";
-import { useTheme } from "drape-switcher";
+import { useTheme } from "@drapeui/switcher";
 
 export function ThemeButton() {
   const { setTheme } = useTheme();

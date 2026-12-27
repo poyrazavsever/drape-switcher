@@ -1,5 +1,5 @@
 {
-  "name": "drape-switcher",
+  "name": "@drapeui/switcher",
   "version": "1.0.3",
   "description": "React theme switching with CSS variables, system preferences and persistent light, dark and custom themes.",
   "author": "Poyraz Avsever",

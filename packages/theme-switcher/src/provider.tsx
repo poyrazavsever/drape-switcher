@@ -143,7 +143,7 @@ export const ThemeProvider: React.FC<ThemeProviderProps> = ({
           setStoredTheme(storageKey, themeName);
         }
       } else {
-        console.warn(`[drape-switcher] Theme '${themeName}' not found.`);
+        console.warn(`[@drapeui/switcher] Theme '${themeName}' not found.`);
       }
     },
     [themes, enableStorage, storageKey, enableSystem]
@@ -259,7 +259,7 @@ export const useTheme = (): ThemeContextType => {
   const context = useContext(ThemeContext);
   if (context === undefined) {
     throw new Error(
-      "[drape-switcher] useTheme must be used within a ThemeProvider"
+      "[@drapeui/switcher] useTheme must be used within a ThemeProvider"
     );
   }
   return context;

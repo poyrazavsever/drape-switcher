@@ -5,7 +5,7 @@ export default function Docs() {
     <Overview
       title="Drape Switcher docs"
       description="Set up light, dark and custom themes in React and remember each visitor’s choice."
-      pkg="drape-switcher"
+      pkg="@drapeui/switcher"
       groups={[
         {
           title: "Get started",

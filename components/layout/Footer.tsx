@@ -32,7 +32,7 @@ export function Footer({ lang }: FooterProps) {
       },
       {
         label: t.npmPackage,
-        href: "https://www.npmjs.com/package/drape-switcher",
+        href: "https://www.npmjs.com/package/@drapeui/switcher",
         external: true,
       },
       { label: t.blog, href: "https://poyrazavsever.com/blog", external: true },
