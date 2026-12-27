@@ -1,27 +1,31 @@
 {
-  "name": "reactive-switcher",
+  "name": "drape-switcher",
   "version": "1.0.3",
-  "description": "Type-safe, modular, and instant theme switching for React & Tailwind CSS v4",
+  "description": "React theme switching with CSS variables, system preferences and persistent light, dark and custom themes.",
   "author": "Poyraz Avsever",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/poyrazavsever/reactive-switcher"
+    "url": "git+https://github.com/poyrazavsever/drape-switcher.git",
+    "directory": "packages/theme-switcher"
   },
-  "homepage": "https://reactive-switcher.poyrazavsever.com",
+  "homepage": "https://switcher.drapeui.com",
   "bugs": {
-    "url": "https://github.com/poyrazavsever/reactive-switcher/issues"
+    "url": "https://github.com/poyrazavsever/drape-switcher/issues"
   },
   "keywords": [
+    "drape",
+    "drape-switcher",
     "react",
-    "theme",
+    "typescript",
     "theme-switcher",
+    "theme-provider",
     "dark-mode",
     "light-mode",
-    "tailwindcss",
+    "themes",
     "css-variables",
-    "typescript",
-    "next.js"
+    "tailwindcss",
+    "nextjs"
   ],
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
@@ -40,7 +44,9 @@
   },
   "files": [
     "dist",
-    "README.md"
+    "README.md",
+    "LICENSE",
+    "brand"
   ],
   "scripts": {
     "build": "tsup",

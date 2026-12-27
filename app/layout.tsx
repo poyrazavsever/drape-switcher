@@ -1,11 +1,14 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import "./family.css";
+import "@/web/shell.css";
+import { Site } from "./site";
 
 import { ThemeProvider } from "@/packages/theme-switcher/src";
 import { themes } from "@/landing/themes";
 
 export const metadata: Metadata = {
-  title: "Reactive Switcher - A theme switcher for React apps",
+  title: "Drape Switcher - A theme switcher for React apps",
   description:
     "Type-safe, modular, and instant theme switching for React & Tailwind CSS v4. Zero runtime overhead with CSS variables.",
 };
@@ -23,7 +26,7 @@ export default function RootLayout({
           defaultTheme="light"
           storageKey="reactive-switcher-demo-theme"
         >
-          {children}
+          <Site>{children}</Site>
         </ThemeProvider>
       </body>
     </html>

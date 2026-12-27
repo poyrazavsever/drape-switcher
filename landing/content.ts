@@ -9,7 +9,7 @@ export const content = {
       subtitle:
         "Type-safe, modular, and instant theme switching for React & Tailwind CSS v4.",
       cta: "Get Started",
-      install: "npm install reactive-switcher",
+      install: "npm install drape-switcher",
       typescript: "TypeScript",
       fullSupport: "Full Support",
       tailwindV4: "Tailwind v4",
@@ -109,7 +109,7 @@ export const content = {
       subtitle:
         "React ve Tailwind CSS v4 için tip güvenli, modüler ve anlık tema değiştirici.",
       cta: "Başlayın",
-      install: "npm install reactive-switcher",
+      install: "npm install drape-switcher",
       typescript: "TypeScript",
       fullSupport: "Tam Destek",
       tailwindV4: "Tailwind v4",
