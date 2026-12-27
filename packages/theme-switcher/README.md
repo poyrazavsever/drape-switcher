@@ -16,7 +16,7 @@ React theme switching with CSS variables, system preferences and persistent ligh
 Install alongside React and React DOM 18 or later.
 
 ```sh
-npm install drape-switcher
+npm install @drapeui/switcher
 ```
 
 ## Quick start
@@ -26,7 +26,7 @@ Define themes once, then place the picker inside the provider. Selecting **Syste
 ```tsx
 "use client";
 
-import { ThemeProvider, ThemeSwitcher, type ThemesConfig } from "drape-switcher";
+import { ThemeProvider, ThemeSwitcher, type ThemesConfig } from "@drapeui/switcher";
 
 const themes = {
   light: { name: "light", type: "light", colors: { page: "#f4fcf0", ink: "#0b3025" } },
@@ -62,7 +62,7 @@ For a custom control, render this component inside the same provider.
 ```tsx
 "use client";
 
-import { useTheme } from "drape-switcher";
+import { useTheme } from "@drapeui/switcher";
 
 export function NightMode() {
   const { resolvedTheme, setTheme } = useTheme();
@@ -90,7 +90,7 @@ export function NightMode() {
 
 ## Moving from Reactive Switcher
 
-Change the import path to `drape-switcher`. Existing saved preferences still work because the default storage key is unchanged. For Drape UI, import `drapeThemes` from `drape-ui/themes` and load `drape-ui/preset.css` once.
+Change the import path to `@drapeui/switcher`. Existing saved preferences still work because the default storage key is unchanged. For Drape UI, import `drapeThemes` from `@drapeui/core/themes` and load `@drapeui/core/preset.css` once.
 
 ## Build locally
 

@@ -11,7 +11,7 @@ export function SwitcherExample({ initial = "buttons" }: { initial?: Mode }) {
   const { theme, resolvedTheme } = useTheme();
   const tr = useContext(Language) === "tr";
   const code =
-    '"use client";\nimport { ThemeSwitcher } from "drape-switcher";\n\n// Inside your ThemeProvider\nexport function ThemePicker() {\n  return <ThemeSwitcher variant="' +
+    '"use client";\nimport { ThemeSwitcher } from "@drapeui/switcher";\n\n// Inside your ThemeProvider\nexport function ThemePicker() {\n  return <ThemeSwitcher variant="' +
     variant +
     '" />;\n}';
   return (
