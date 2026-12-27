@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/poyrazavsever/drape-switcher/drape-branding/packages/theme-switcher/brand/logo-dark.svg">
-    <img src="https://raw.githubusercontent.com/poyrazavsever/drape-switcher/drape-branding/packages/theme-switcher/brand/logo.svg" width="475" alt="Drape Switcher">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/poyrazavsever/drape-switcher/master/packages/theme-switcher/brand/logo-dark.svg">
+    <img src="https://raw.githubusercontent.com/poyrazavsever/drape-switcher/master/packages/theme-switcher/brand/logo.svg" width="475" alt="Drape Switcher">
   </picture>
 </p>
 
@@ -9,9 +9,7 @@
 
 React theme switching with CSS variables, system preferences and persistent light, dark and custom themes.
 
-[Documentation](https://switcher.drapeui.com) · [Source](https://github.com/poyrazavsever/drape-switcher/tree/drape-branding) · [Report an issue](https://github.com/poyrazavsever/drape-switcher/issues)
-
-> The Drape package name is pending publication. The install command below targets the upcoming release. To try it today, build this branch locally.
+[Documentation](https://switcher.drapeui.com) · [Source](https://github.com/poyrazavsever/drape-switcher) · [Report an issue](https://github.com/poyrazavsever/drape-switcher/issues)
 
 ## Installation
 
@@ -97,7 +95,7 @@ Change the import path to `drape-switcher`. Existing saved preferences still wor
 ## Build locally
 
 ```sh
-git clone --branch drape-branding https://github.com/poyrazavsever/drape-switcher.git
+git clone https://github.com/poyrazavsever/drape-switcher.git
 cd drape-switcher
 cd packages/theme-switcher
 pnpm install --frozen-lockfile
@@ -110,7 +108,7 @@ Install the generated `.tgz` in a test project with `npm install /path/to/packag
 
 ## Drape packages
 
-[Drape UI](https://github.com/poyrazavsever/drape-ui/tree/drape-branding) · [Drape Switcher](https://github.com/poyrazavsever/drape-switcher/tree/drape-branding) · [Drape Image](https://github.com/poyrazavsever/drape-image/tree/drape-branding)
+[Drape UI](https://github.com/poyrazavsever/drape-ui) · [Drape Switcher](https://github.com/poyrazavsever/drape-switcher) · [Drape Image](https://github.com/poyrazavsever/drape-image)
 
 ## License
 

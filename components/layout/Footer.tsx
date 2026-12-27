@@ -20,19 +20,19 @@ export function Footer({ lang }: FooterProps) {
       { label: t.features, href: "#features" },
       {
         label: t.changelog,
-        href: "https://github.com/poyrazavsever/reactive-switcher/releases",
+        href: "https://github.com/poyrazavsever/drape-switcher/releases",
         external: true,
       },
     ],
     resources: [
       {
         label: t.github,
-        href: "https://github.com/poyrazavsever/reactive-switcher",
+        href: "https://github.com/poyrazavsever/drape-switcher",
         external: true,
       },
       {
         label: t.npmPackage,
-        href: "https://www.npmjs.com/package/reactive-switcher",
+        href: "https://www.npmjs.com/package/drape-switcher",
         external: true,
       },
       { label: t.blog, href: "https://poyrazavsever.com/blog", external: true },
@@ -54,7 +54,7 @@ export function Footer({ lang }: FooterProps) {
   return (
     <footer className="relative border-t border-surface-200/50 bg-gradient-to-b from-surface-50/50 to-background">
       {/* Background Pattern */}
-      <div className="absolute inset-0 -z-10 opacity-50">
+      <div className="absolute inset-0 -z-10 overflow-hidden opacity-50">
         <div className="absolute bottom-0 left-1/4 w-96 h-96 bg-primary/5 rounded-full blur-[120px]" />
         <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-accent/5 rounded-full blur-[120px]" />
       </div>
@@ -68,28 +68,16 @@ export function Footer({ lang }: FooterProps) {
               href="/"
               className="inline-flex items-center gap-3 mb-6 group"
             >
-              <div className="relative w-10 h-10 rounded-xl overflow-hidden shadow-lg shadow-primary/10 group-hover:shadow-primary/20 transition-shadow">
-                <Image
-                  src="/logo/Logo.png"
-                  alt="Reactive Switcher"
-                  fill
-                  className="object-cover"
-                />
-              </div>
-              <div>
-                <span className="text-lg font-bold text-foreground">
-                  Reactive
-                </span>
-                <span className="text-lg font-bold text-primary">Switcher</span>
-              </div>
-            </Link>
+              <Image src="/brand/logo.svg" alt="Drape Switcher" width={192} height={30} className="family-logo light-logo"/>
+ <Image src="/brand/logo-dark.svg" alt="Drape Switcher" width={192} height={30} className="family-logo dark-logo"/>
+ </Link>
             <p className="text-secondary text-sm leading-relaxed mb-6 max-w-sm">
               {t.description}
             </p>
             {/* Social Links */}
             <div className="flex items-center gap-3">
               <a
-                href="https://github.com/poyrazavsever/reactive-switcher"
+                href="https://github.com/poyrazavsever/drape-switcher"
                 target="_blank"
                 className="w-10 h-10 rounded-xl bg-surface-100 border border-surface-200/50 flex items-center justify-center text-secondary hover:text-foreground hover:bg-surface-200 transition-all"
               >
@@ -197,7 +185,7 @@ export function Footer({ lang }: FooterProps) {
           </p>
           <div className="flex items-center gap-4 text-sm text-secondary">
             <a
-              href="https://github.com/poyrazavsever/reactive-switcher"
+              href="https://github.com/poyrazavsever/drape-switcher"
               target="_blank"
               className="hover:text-primary transition-colors flex items-center gap-1"
             >

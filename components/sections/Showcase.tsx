@@ -1,5 +1,7 @@
 "use client";
 
+import { SwitcherExample } from "@/app/docs/SwitcherExample";
+import { ArticleHeader } from "@/web/shell";
 import { useTheme, ThemeProvider } from "@/packages/theme-switcher/src";
 import { themes } from "@/landing/themes";
 import { Lang, content } from "@/landing/content";
@@ -39,18 +41,6 @@ function ShowcaseContent({ lang }: ShowcaseProps) {
 
   return (
     <div className="max-w-7xl mx-auto">
-      {/* Section Header */}
-      <div className="text-center max-w-3xl mx-auto mb-16">
-        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/10 border border-accent/20 text-accent text-sm font-medium mb-6">
-          <Icons.Palette className="w-4 h-4" />
-          {s.interactiveDemo}
-        </div>
-        <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-4">
-          {t.title}
-        </h2>
-        <p className="text-lg text-secondary">{t.desc}</p>
-      </div>
-
       <div className="grid lg:grid-cols-12 gap-8 lg:gap-12 items-start">
         {/* Controls Panel */}
         <div className="lg:col-span-4 space-y-6">
@@ -247,7 +237,7 @@ function ShowcaseContent({ lang }: ShowcaseProps) {
                           <div className="w-2 h-2 rounded-full bg-primary" />
                           {action}
                         </button>
-                      )
+                      ),
                     )}
                   </div>
                 </div>
@@ -263,13 +253,22 @@ function ShowcaseContent({ lang }: ShowcaseProps) {
 // Ana Bileşen
 export function Showcase(props: ShowcaseProps) {
   return (
-    <section
-      id="showcase"
-      className="py-24 lg:py-32 px-4 sm:px-6 lg:px-8 relative overflow-hidden"
-    >
+    <section id="showcase" className="relative overflow-hidden">
       {/* Background */}
       <div className="absolute inset-0 -z-10 bg-gradient-to-b from-surface-50/50 via-background to-background" />
 
+      <ArticleHeader
+        title={content[props.lang].demo.title}
+        description={
+          props.lang === "tr"
+            ? "Tema seçicileri dene ve örnek kodu kopyala."
+            : "Try three theme controls and copy the code for your app."
+        }
+      />
+      <SwitcherExample />
+      <h2 className="text-2xl font-bold mb-5">
+        {props.lang === "tr" ? "Bağımsız tema" : "Scoped theme"}
+      </h2>
       <ThemeProvider
         themes={themes}
         defaultTheme="dark"
